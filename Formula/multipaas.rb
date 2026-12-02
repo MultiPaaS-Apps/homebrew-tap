@@ -5,20 +5,20 @@
 class Multipaas < Formula
   desc "Sign in to MultiPaaS and work with your apps from the command line"
   homepage "https://github.com/MultiPaaS-Apps/cli"
-  version "1.23.0"
+  version "1.24.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/MultiPaaS-Apps/cli/releases/download/v1.23.0/multipaas_1.23.0_darwin_amd64.tar.gz"
-      sha256 "e9b923cbdd5dc251d99cb15348cd829f7d07f9bab234f807fd236e387f71841a"
+      url "https://github.com/MultiPaaS-Apps/cli/releases/download/v1.24.0/multipaas_1.24.0_darwin_amd64.tar.gz"
+      sha256 "b4e1d9b6627dae5a5317ff8280ae35477012bbdb1b92c41771df114b8e7f415d"
 
       define_method(:install) do
         bin.install "multipaas"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/MultiPaaS-Apps/cli/releases/download/v1.23.0/multipaas_1.23.0_darwin_arm64.tar.gz"
-      sha256 "4968acd2800ff90223fc1bde775dfae2044fb19a376aa6e5245838f07fda123c"
+      url "https://github.com/MultiPaaS-Apps/cli/releases/download/v1.24.0/multipaas_1.24.0_darwin_arm64.tar.gz"
+      sha256 "77dfdd9c96e82e5a6869a9fb8e3a5e5b2d934cdc104e398e5fd4c791f039a33f"
 
       define_method(:install) do
         bin.install "multipaas"
@@ -28,15 +28,15 @@ class Multipaas < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/MultiPaaS-Apps/cli/releases/download/v1.23.0/multipaas_1.23.0_linux_amd64.tar.gz"
-      sha256 "4013ed8011a23c4fff0732f748a86c57302c7acb453330bf6500b3649bdb15ef"
+      url "https://github.com/MultiPaaS-Apps/cli/releases/download/v1.24.0/multipaas_1.24.0_linux_amd64.tar.gz"
+      sha256 "28a523a742e9cd941ab1f59fb980d3eaf803a75858d20c8dc5ff43350a7067a2"
       define_method(:install) do
         bin.install "multipaas"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/MultiPaaS-Apps/cli/releases/download/v1.23.0/multipaas_1.23.0_linux_arm64.tar.gz"
-      sha256 "849568a94e4d738fd8ed7ce119aa82cf1ff61de794561ef38db4a678833e9799"
+      url "https://github.com/MultiPaaS-Apps/cli/releases/download/v1.24.0/multipaas_1.24.0_linux_arm64.tar.gz"
+      sha256 "142bf60bdc491d5d330c2562ecd39155d147e365a8e99c8fe01e80e349ffeec7"
       define_method(:install) do
         bin.install "multipaas"
       end
